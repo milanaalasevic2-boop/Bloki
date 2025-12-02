@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Positioning Task</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+/* Общий стиль квадратов */
+div {
+    width: 120px;
+    height: 120px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 5px;
+    box-sizing: border-box;
+    font-weight: bold;
+}
+
+/* ---------------- STATIC ---------------- */
+.box-static {
+    background: #a8d3df;
+    position: static;
+    margin-bottom: 10px;
+}
+
+/* ---------------- RELATIVE ---------------- */
+.box-relative-1 {
+    background: #a0e8a0;
+    position: relative;
+    left: 40px;
+    top: 10px;
+}
+
+.box-relative-2 {
+    background: #f8bccc;
+    position: relative;
+    left: 80px;
+    top: -20px;
+}
+
+/* ---------------- ABSOLUTE INSIDE CONTAINER ---------------- */
+.container {
+    width: 400px;
+    height: 300px;
+    background: #d3d3d3;
+    margin-top: 50px;
+    position: relative;
+}
+
+.box-absolute-1 {
+    background: #ff9966;
+    position: absolute;
+    top: 20px;
+    left: 40px;
+}
+
+.box-absolute-2 {
+    background: #99d6ff;
+    position: absolute;
+    top: 80px;
+    left: 80px;
+}
+
+.box-absolute-3 {
+    background: #800080;
+    position: absolute;
+    top: 130px;
+    left: 130px;
+}
+
+/* ---------------- Z-INDEX ---------------- */
+.box-zindex-1 {
+    background: #e57373;
+    position: relative;
+    width: 200px;
+    height: 200px;
+    left: 200px;
+    top: -350px;
+    z-index: 5;
+}
+
+.box-zindex-2 {
+    background: #27bfbf;
+    position: relative;
+    width: 200px;
+    height: 200px;
+    left: 260px;
+    top: -530px;
+    z-index: 4;
+}
+
+/* ---------------- FIXED ---------------- */
+.box-fixed-1 {
+    background: yellow;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+.box-fixed-2 {
+    background: orange;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Static positioned boxes -->
+<div class="box-static">Static</div>
+<div class="box-static">Static</div>
+
+<!-- Relative positioned boxes -->
+<div class="box-relative-1">Relative 1</div>
+<div class="box-relative-2">Relative 2</div>
+
+<!-- Container with absolute positioned boxes -->
+<div class="container">
+    <div class="box-absolute-1">Absolute 1</div>
+    <div class="box-absolute-2">Absolute 2</div>
+    <div class="box-absolute-3">Absolute 3</div>
+</div>
+
+<!-- Overlapping boxes with z-index -->
+<div class="box-zindex-1">Z-Index 5</div>
+<div class="box-zindex-2">Z-Index 4</div>
+
+<!-- Fixed positioned boxes -->
+<div class="box-fixed-1">Fixed Top-Right</div>
+<div class="box-fixed-2">Fixed Bottom-Left</div>
+
+</body>
+</html>
